@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Snowfall } from "falling-snow";
 
 const sectionNames = { home: "Intro", about: "Story", skills: "Skills", projects: "Work", contact: "Contact" };
 
